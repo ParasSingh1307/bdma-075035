@@ -1,0 +1,5 @@
+archive/
+old_mongosh_version/
+/loans_raw.json
+.env
+node_modules/
