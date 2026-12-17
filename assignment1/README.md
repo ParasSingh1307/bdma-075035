@@ -1,6 +1,6 @@
 # Assignment 1 – MongoDB Basics & Data Preparation
 
-Paras Singh · Roll no. 075035 · Big Data Management & Analytics
+Paras Singh · Roll no. 075035 · Big Data Analytics
 
 For this assignment I picked a library. The idea is a public library in Delhi NCR with four branches (Delhi Connaught, Faridabad NIT, Gurugram Central and Noida Sector 18) that lends books to its members. One document in the raw file is one loan: a member borrowing one book on one day.
 
