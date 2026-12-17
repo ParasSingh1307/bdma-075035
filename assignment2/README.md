@@ -1,6 +1,6 @@
 # Assignment 2 – Two Business Problems, Analysed With Queries
 
-Paras Singh · Roll no. 075035 · Big Data Management & Analytics
+Paras Singh · Roll no. 075035 · Big Data Analytics
 
 For this assignment I used a real e-commerce dataset from Brazil (Olist) and looked at two questions:
 
